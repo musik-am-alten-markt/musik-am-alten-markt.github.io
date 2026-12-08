@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Wird beim Build aus src/lib/site.ts erzeugt. Bei Domainwechsel hier anpassen.
+Sitemap: https://musik-am-alten-markt.github.io/sitemap.xml
