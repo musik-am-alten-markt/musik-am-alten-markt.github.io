@@ -38,9 +38,9 @@ export const translations = {
     },
 
     values: [
-      { title: "Herzlich", body: "Wer hereinkommt, wird wie ein guter Bekannter empfangen." },
+      { title: "Persönlich", body: "Wir nehmen uns Zeit für Ihre Wünsche und Anliegen." },
       { title: "Fachkundig", body: "Jahrzehntelange Erfahrung mit Instrumenten aller Art." },
-      { title: "Kinderfreundlich", body: "Geduldige Beratung für die ersten musikalischen Schritte." },
+      { title: "Kinder willkommen", body: "Beratung für die ersten musikalischen Schritte." },
     ],
     services: {
       eyebrow: "Wir bieten",
@@ -116,9 +116,9 @@ export const translations = {
     },
 
     values: [
-      { title: "Welcoming", body: "Walk in and you're treated like an old friend." },
-      { title: "Expert", body: "Decades of experience with instruments of every kind." },
-      { title: "Kid-friendly", body: "Patient guidance for those very first musical steps." },
+      { title: "Welcoming", body: "We take the time to understand your needs and preferences." },
+      { title: "Expertise", body: "Decades of experience with instruments of every kind." },
+      { title: "Kids Welcome", body: "Guidance for those very first musical steps." },
     ],
     services: {
       eyebrow: "What we offer",
